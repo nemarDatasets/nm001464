@@ -1,0 +1,6 @@
+{
+  "depth_um": {
+    "Description": "source chan_depth: contact depth along the probe",
+    "Units": "um"
+  }
+}

@@ -1,0 +1,9 @@
+Brain Vision Data Exchange Marker File Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-01_task-rest_ieeg.eeg
+
+[Marker Infos]
+; Mk<n>=<Type>,<Description>,<Position in data points>,<Size in data points>,<Channel number (0 = all)>
+Mk1=New Segment,,1,1,0

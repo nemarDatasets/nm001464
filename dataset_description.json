@@ -1,0 +1,37 @@
+{
+  "Name": "Data for Laminar organization of cellular microcircuits modulating human interictal epileptiform discharges",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Alexander Silva",
+    "Jonathan Kleen"
+  ],
+  "HowToAcknowledge": "Cite the paper 'Laminar organization of cellular microcircuits modulating human interictal epileptiform discharges' (Nature Neuroscience 2026, doi:10.1038/s41593-026-02258-4) and zenodo doi:10.5281/zenodo.18651142.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.18651142",
+    "https://doi.org/10.1038/s41593-026-02258-4"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5281/zenodo.18651142",
+      "DOI": "10.5281/zenodo.18651142",
+      "Version": "1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "convert_co1103.py",
+      "Description": "close-out lane 2: FIG1 lfp array -> one continuous BrainVision run"
+    },
+    {
+      "Name": "co1103_stage.py",
+      "Description": "Packaging of the close-out lane 2 BIDS conversion (Nov 2026) as a NEMAR deposit (README/licence text only; data files unchanged)."
+    }
+  ],
+  "Acknowledgements": "Public NEMAR BIDS conversion of Zenodo record 18651142 (doi:10.5281/zenodo.18651142, source_data.zip, FIG1/sample_ieds_lfp_vars.npz), accompanying Silva, Kleen et al. (2026), Nature Neuroscience (doi:10.1038/s41593-026-02258-4).",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "University of California, San Francisco (UCSF) Institutional Review Board; written informed consent (Silva et al. 2026, Nature Neuroscience, doi:10.1038/s41593-026-02258-4)."
+  ]
+}
