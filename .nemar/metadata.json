@@ -1,0 +1,89 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Alexander Silva": {
+      "orcid": "0000-0003-0838-4136",
+      "affiliations": [
+        {
+          "name": "University of California, San Francisco",
+          "identifier": "https://ror.org/043mz5j54",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Jonathan Kleen": {
+      "orcid": "0000-0003-2622-3205"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.18651142",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41593-026-02258-4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001464",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001464",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data for Laminar organization of cellular microcircuits modulating human interictal epileptiform discharges",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "876 MB (3 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS conversion of a single continuous intracranial local field potential excerpt (about 19.5 minutes, 512 Hz, 384 contacts) recorded with a Neuropixels probe in human cortex. The excerpt comes from the figure source data accompanying a study of the laminar organization of cellular microcircuits that modulate human interictal epileptiform discharges. Spike data, IED-locked epochs and other figure panels from the original release are not included.",
+  "methods_description": "The recording is a Neuropixels laminar local field potential excerpt from human cortex, with 384 contacts sampled at 512 Hz and contact depth along the probe provided. It was converted from a NumPy archive (FIG1/sample_ieds_lfp_vars.npz) into one continuous BrainVision run in BIDS iEEG format.",
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Neuropixels"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "interictal epileptiform discharges"
+    },
+    {
+      "term": "laminar recording"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "human cortex"
+    }
+  ],
+  "source_hash": "9bf9d5076024e9b8c09624f49d4d12fce6498e6f9e6fdcfcc37b6a42bf8378e8"
+}
