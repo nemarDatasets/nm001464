@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data for Laminar organization of cellular microcircuits modulating human interictal epileptiform discharges",
+  "description": "A BIDS conversion of a single continuous intracranial local field potential excerpt recorded with a 384-contact Neuropixels probe in human cortex. The excerpt is 19.5 minutes long, sampled at 512 Hz, and includes contact depth along the probe. It derives from the figure source data accompanying a study of laminar cellular microcircuits that modulate human interictal epileptiform discharges.",
+  "methods_description": "Continuous local field potential excerpt from a Neuropixels probe (384 contacts) in human cortex, sampled at 512 Hz for 19.5 minutes, with contact depth along the probe provided. Converted from a Zenodo NumPy archive (FIG1/sample_ieds_lfp_vars.npz) to a single continuous BrainVision run in BIDS iEEG format.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Alexander Silva": {
       "orcid": "0000-0003-0838-4136",
@@ -16,6 +21,28 @@
       "orcid": "0000-0003-2622-3205"
     }
   },
+  "keywords": [
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "Neuropixels"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "interictal epileptiform discharges"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "laminar recording"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.18651142",
@@ -38,14 +65,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data for Laminar organization of cellular microcircuits modulating human interictal epileptiform discharges",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "876 MB (3 files)"
   ],
@@ -57,33 +81,6 @@
     ".tsv",
     ".vhdr",
     ".vmrk"
-  ],
-  "description": "A BIDS conversion of a single continuous intracranial local field potential excerpt (about 19.5 minutes, 512 Hz, 384 contacts) recorded with a Neuropixels probe in human cortex. The excerpt comes from the figure source data accompanying a study of the laminar organization of cellular microcircuits that modulate human interictal epileptiform discharges. Spike data, IED-locked epochs and other figure panels from the original release are not included.",
-  "methods_description": "The recording is a Neuropixels laminar local field potential excerpt from human cortex, with 384 contacts sampled at 512 Hz and contact depth along the probe provided. It was converted from a NumPy archive (FIG1/sample_ieds_lfp_vars.npz) into one continuous BrainVision run in BIDS iEEG format.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "Neuropixels"
-    },
-    {
-      "term": "local field potential"
-    },
-    {
-      "term": "interictal epileptiform discharges"
-    },
-    {
-      "term": "laminar recording"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "human cortex"
-    }
   ],
   "source_hash": "9bf9d5076024e9b8c09624f49d4d12fce6498e6f9e6fdcfcc37b6a42bf8378e8"
 }
