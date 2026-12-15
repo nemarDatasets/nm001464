@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for Laminar organization of cellular microcircuits modulating human interictal epileptiform discharges",
-  "description": "A BIDS conversion of a single continuous intracranial local field potential excerpt recorded with a 384-contact Neuropixels probe in human cortex. The excerpt is 19.5 minutes long, sampled at 512 Hz, and includes contact depth along the probe. It derives from the figure source data accompanying a study of laminar cellular microcircuits that modulate human interictal epileptiform discharges.",
-  "methods_description": "Continuous local field potential excerpt from a Neuropixels probe (384 contacts) in human cortex, sampled at 512 Hz for 19.5 minutes, with contact depth along the probe provided. Converted from a Zenodo NumPy archive (FIG1/sample_ieds_lfp_vars.npz) to a single continuous BrainVision run in BIDS iEEG format.",
+  "description": "A BIDS conversion of figure source data from a study of how cellular microcircuits across cortical layers modulate human interictal epileptiform discharges (IEDs). It contains one continuous 19.5-minute local field potential excerpt recorded at 512 Hz from 384 contacts of a Neuropixels probe in human cortex, with contact depth along the probe. Spike data, IED-locked epochs and other figure panels from the original release are not included.",
+  "methods_description": "Local field potentials were recorded with a Neuropixels probe (384 contacts) in human cortex at 512 Hz. The excerpt, about 19.5 minutes long, was converted from an npz file to a single continuous BrainVision run in BIDS iEEG format. Contact depth along the probe is retained.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,24 +23,24 @@
   },
   "keywords": [
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "Neuropixels"
     },
     {
+      "term": "interictal epileptiform discharges"
+    },
+    {
       "term": "local field potential"
     },
     {
-      "term": "interictal epileptiform discharges"
+      "term": "cortical laminar organization"
     },
     {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "laminar recording"
     }
   ],
   "related_identifiers": [
