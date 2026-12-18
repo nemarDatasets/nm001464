@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001464-blue)](https://doi.org/10.82901/nemar.nm001464)
+
 # Data for Laminar organization of cellular microcircuits modulating human interictal epileptiform discharges
 
 ## What this dataset is
