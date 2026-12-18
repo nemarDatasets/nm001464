@@ -33,5 +33,6 @@
   "Version": "1.0.0",
   "EthicsApprovals": [
     "University of California, San Francisco (UCSF) Institutional Review Board; written informed consent (Silva et al. 2026, Nature Neuroscience, doi:10.1038/s41593-026-02258-4)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001464"
 }
