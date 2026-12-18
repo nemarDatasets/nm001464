@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for Laminar organization of cellular microcircuits modulating human interictal epileptiform discharges",
-  "description": "A BIDS conversion of figure source data from a study of how cellular microcircuits across cortical layers modulate human interictal epileptiform discharges (IEDs). It contains one continuous 19.5-minute local field potential excerpt recorded at 512 Hz from 384 contacts of a Neuropixels probe in human cortex, with contact depth along the probe. Spike data, IED-locked epochs and other figure panels from the original release are not included.",
-  "methods_description": "Local field potentials were recorded with a Neuropixels probe (384 contacts) in human cortex at 512 Hz. The excerpt, about 19.5 minutes long, was converted from an npz file to a single continuous BrainVision run in BIDS iEEG format. Contact depth along the probe is retained.",
+  "description": "This BIDS iEEG dataset contains a single continuous local field potential excerpt (about 19.5 minutes, 512 Hz, 384 contacts) recorded with a Neuropixels probe in human cortex. It accompanies a study of the laminar organization of cellular microcircuits that modulate interictal epileptiform discharges. It is a NEMAR conversion of the figure source data from the Zenodo release, and the recording is stored as one resting-state run with contact depth along the probe.",
+  "methods_description": "Local field potentials were recorded from human cortex with a 384-contact Neuropixels probe and sampled at 512 Hz. The roughly 19.5-minute excerpt from the source figure data was converted to a single continuous BrainVision run in BIDS iEEG format, with contact depths along the probe provided.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,19 +23,19 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "iEEG"
     },
     {
       "term": "Neuropixels"
     },
     {
-      "term": "interictal epileptiform discharges"
-    },
-    {
       "term": "local field potential"
     },
     {
-      "term": "cortical laminar organization"
+      "term": "interictal epileptiform discharges"
+    },
+    {
+      "term": "laminar recording"
     },
     {
       "term": "Epilepsy",
@@ -80,7 +80,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "9bf9d5076024e9b8c09624f49d4d12fce6498e6f9e6fdcfcc37b6a42bf8378e8"
+  "source_hash": "e48b3297b1e91a3b68b445f01de8afddc183bd618da3569b44428aed347a2109"
 }
